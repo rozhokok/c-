@@ -1,7 +1,7 @@
 ﻿#include "Box.hpp"
 #include <algorithm>
 
-using namespace myNamespace;
+namespace myNamespace {
 
 Box::Box(int length, int width, int height, double weight, int value) {
     this->length = length;
@@ -106,3 +106,4 @@ void Box::setWidth(int width) { this->width = width; }
 void Box::setHeight(int height) { this->height = height; }
 void Box::setWeight(double weight) { this->weight = weight; }
 void Box::setValue(int value) { this->value = value; }
+}

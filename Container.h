@@ -4,7 +4,6 @@
 #include "Box.hpp"
 
 namespace myNamespace {
-
 	class ContainerIllegalArgumentException {};
 
 	class Container {
